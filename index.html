@@ -1,667 +1,503 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oyinkansola Olabode — Senior DevOps Engineer</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Oyinkansola Olabode, Amazon Connect and AWS</title>
+    <meta name="description"
+        content="Amazon Connect solutions architect in Toronto. Contact centres built end to end, and the AWS platforms they run on.">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://generalfocus.github.io/">
+    <meta property="og:title" content="Oyinkansola Olabode, Amazon Connect and AWS">
+    <meta property="og:description"
+        content="Amazon Connect solutions architect in Toronto. Contact centres built end to end, and the AWS platforms they run on.">
+    <meta property="og:image" content="https://generalfocus.github.io/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt"
+        content="Oyinkansola Olabode — Amazon Connect and AWS solutions architect call-routing diagram">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Oyinkansola Olabode, Amazon Connect and AWS">
+    <meta name="twitter:description"
+        content="Amazon Connect solutions architect in Toronto. Contact centres built end to end, and the AWS platforms they run on.">
+    <meta name="twitter:image" content="https://generalfocus.github.io/og-image.png">
+    <link rel="canonical" href="https://generalfocus.github.io/">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='white'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%232347d9' stroke-width='4'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Syne:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-
+    <script>document.documentElement.classList.add('js');</script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Oyinkansola Olabode",
+            "jobTitle": "AWS Solutions Architect",
+            "description": "Amazon Connect solutions architect in Toronto. Contact centres built end to end, and the AWS platforms they run on.",
+            "url": "https://generalfocus.github.io/",
+            "email": "mailto:oyinkansola.qo@gmail.com",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Toronto",
+                "addressRegion": "ON",
+                "addressCountry": "CA"
+            },
+            "knowsAbout": [
+                "Amazon Connect",
+                "AWS",
+                "Terraform",
+                "AWS CDK",
+                "DevOps",
+                "Cloud Architecture"
+            ],
+            "sameAs": [
+                "https://linkedin.com/in/oyinkansola-olabode/",
+                "https://github.com/GeneralFocus",
+                "https://x.com/generalfocus1",
+                "https://buildroulette.dev",
+                "https://www.credly.com/users/oyinkansola-olabode/badges"
+            ]
+        }
+    </script>
 </head>
 
 <body>
-    <div class="hgrid"></div>
+    <div class="container">
+        <header>
+            <span>Oyinkansola Olabode</span>
+            <nav aria-label="Main">
+                <a href="#connect">Connect</a>
+                <a href="#devops">DevOps</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
 
-    <div class="mob" id="mob">
-        <a href="#about" onclick="cm()">About</a>
-        <a href="#stack" onclick="cm()">Stack</a>
-        <a href="#certifications" onclick="cm()">Certifications</a>
-        <a href="#experience" onclick="cm()">Experience</a>
-        <a href="#projects" onclick="cm()">Projects</a>
-        <a href="#contact" onclick="cm()">Contact</a>
+        <main>
+            <h1>I design and build contact centres on Amazon Connect, and the AWS platforms they run on.</h1>
+            <p class="lead">Solutions architect in Toronto, with 6+ years across software engineering, cloud and DevOps.</p>
+
+            <section class="diagram" data-mode="fail" aria-label="How a call is routed">
+                <div class="wide">
+                    <svg viewBox="0 0 1040 168" role="img"
+                        aria-label="A call moving from caller to menu, lookup, queue and agent, with a fallback message around the lookup and voicemail around the queue">
+                        <g fill="none" stroke-width="1.5" stroke-linejoin="round">
+                            <path d="M490 60 L560 130 H680 L750 60" data-part="cFall" data-trigger="fail"></path>
+                            <path d="M770 60 L840 130 H962 L1032 60" data-part="cVoice" data-trigger="wait"></path>
+                            <path d="M8 60 H490 M750 60 H770" stroke="#15171c"></path>
+                            <path d="M490 60 H750" data-part="cLook" data-trigger="normal"></path>
+                            <path d="M770 60 H1032" data-part="cQueue" data-trigger="normal"></path>
+                        </g>
+                        <g fill="#ffffff" stroke="#15171c" stroke-width="1.5">
+                            <circle cx="8" cy="60" r="5"></circle>
+                            <circle cx="250" cy="60" r="5"></circle>
+                            <circle cx="490" cy="60" r="5" data-node="lookup" data-trigger="fail"></circle>
+                            <circle cx="770" cy="60" r="5" data-node="queue" data-trigger="wait"></circle>
+                            <circle cx="1032" cy="60" r="5"></circle>
+                        </g>
+                        <g fill="#15171c" font-size="18">
+                            <text x="0" y="28">Caller</text>
+                            <text x="250" y="28" text-anchor="middle">Menu</text>
+                            <text x="490" y="28" text-anchor="middle" data-trigger="fail">Lookup</text>
+                            <text x="770" y="28" text-anchor="middle" data-trigger="wait">Queue</text>
+                            <text x="1040" y="28" text-anchor="end">Agent</text>
+                        </g>
+                        <g font-size="17" text-anchor="middle">
+                            <text x="620" y="160" data-part="tFall" data-trigger="fail">Fallback message</text>
+                            <text x="901" y="160" data-part="tVoice" data-trigger="wait">Voicemail</text>
+                        </g>
+                        <path class="route-track" fill="none" stroke="none"></path>
+                        <circle r="6" cx="1032" cy="60" class="dot" data-kind="wide"></circle>
+                    </svg>
+                </div>
+                <div class="phone">
+                    <svg viewBox="0 0 320 356" role="img"
+                        aria-label="A call moving from caller to menu, lookup, queue and agent, with a fallback message around the lookup and voicemail around the queue">
+                        <g fill="none" stroke-width="1.5" stroke-linejoin="round">
+                            <path d="M12 132 L50 168 V184 L12 220" data-part="cFall" data-trigger="fail"></path>
+                            <path d="M12 240 L50 276 V304 L12 340" data-part="cVoice" data-trigger="wait"></path>
+                            <path d="M12 16 V132 M12 220 V240" stroke="#15171c"></path>
+                            <path d="M12 132 V220" data-part="cLook" data-trigger="normal"></path>
+                            <path d="M12 240 V340" data-part="cQueue" data-trigger="normal"></path>
+                        </g>
+                        <g fill="#ffffff" stroke="#15171c" stroke-width="1.5">
+                            <circle cx="12" cy="16" r="5"></circle>
+                            <circle cx="12" cy="74" r="5"></circle>
+                            <circle cx="12" cy="132" r="5" data-node="lookup" data-trigger="fail"></circle>
+                            <circle cx="12" cy="240" r="5" data-node="queue" data-trigger="wait"></circle>
+                            <circle cx="12" cy="340" r="5"></circle>
+                        </g>
+                        <g fill="#15171c" font-size="16">
+                            <text x="34" y="21">Caller</text>
+                            <text x="34" y="79">Menu</text>
+                            <text x="34" y="137" data-trigger="fail">Lookup</text>
+                            <text x="34" y="245" data-trigger="wait">Queue</text>
+                            <text x="34" y="345">Agent</text>
+                        </g>
+                        <g font-size="15">
+                            <text x="66" y="181" data-part="tFall" data-trigger="fail">Fallback message</text>
+                            <text x="66" y="295" data-part="tVoice" data-trigger="wait">Voicemail</text>
+                        </g>
+                        <path class="route-track" fill="none" stroke="none"></path>
+                        <circle r="6" cx="12" cy="340" class="dot" data-kind="phone"></circle>
+                    </svg>
+                </div>
+                <div class="controls">
+                    <p id="caption" aria-live="polite">In production, a Lambda was throttled under 100K+ calls. My fallback kept callers in the flow and offered a callback.</p>
+                    <div class="modes" role="group" aria-label="Call routing scenarios">
+                        <button type="button" class="pick" data-mode="normal" aria-pressed="false">Normal</button>
+                        <button type="button" class="pick" data-mode="fail" aria-pressed="true">Lambda throttled</button>
+                        <button type="button" class="pick" data-mode="wait" aria-pressed="false">No agent free</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row reveal" id="connect">
+                <h2>Amazon Connect</h2>
+                <div class="two">
+                    <div>
+                        <h3>Voicemail, end to end</h3>
+                        <p>Contact flows, Lambda processing, a multi-mailbox agent inbox, retrieval from an outside
+                            phone, and audio converted to μ-law for playback.</p>
+                    </div>
+                    <div>
+                        <h3>A view Connect didn't have</h3>
+                        <p>A custom agent workspace page that lists voicemails for authorised agents, with the data
+                            served by Lambda.</p>
+                    </div>
+                    <div>
+                        <h3>Site emergencies</h3>
+                        <p>A configuration-driven Lambda that takes every agent at an affected location offline.</p>
+                    </div>
+                    <div>
+                        <h3>Safer releases</h3>
+                        <p>Tooling in AWS CDK that checks dependencies before Connect changes move through Dev, QA
+                            and production.</p>
+                    </div>
+                    <div>
+                        <h3>Faults across vendors</h3>
+                        <p>Traced a missing dialled number through Connect and a third-party system, and showed
+                            which side had lost it.</p>
+                    </div>
+                    <div>
+                        <h3>Tested Lambdas</h3>
+                        <p>Raised unit test coverage to 85%+ across a full module, and cleared its code quality
+                            findings.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row reveal" id="devops">
+                <h2>DevOps</h2>
+                <div class="two">
+                    <div>
+                        <h3>Infrastructure as code</h3>
+                        <p class="res">85% better deployment consistency.</p>
+                        <p>Terraform, AWS CDK, CloudFormation</p>
+                    </div>
+                    <div>
+                        <h3>Delivery</h3>
+                        <p class="res">60% less time to deploy.</p>
+                        <p>GitHub Actions, GitLab CI, CircleCI, Jenkins</p>
+                    </div>
+                    <div>
+                        <h3>Reliability</h3>
+                        <p class="res">40% less time to resolve incidents.</p>
+                        <p>CloudWatch, Prometheus, Grafana, ELK</p>
+                    </div>
+                    <div>
+                        <h3>Containers</h3>
+                        <p class="res">99.95% availability, zero-downtime releases.</p>
+                        <p>Docker, Kubernetes, ECS</p>
+                    </div>
+                    <div>
+                        <h3>Cost</h3>
+                        <p class="res">30% lower monthly cloud spend.</p>
+                        <p>Right-sizing, reserved instances, automated shutdown</p>
+                    </div>
+                    <div>
+                        <h3>Security</h3>
+                        <p class="res">Prepared systems for SOC 2 audit.</p>
+                        <p>IAM hardening, secrets management, PCI DSS Level 1</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row reveal" id="experience">
+                <h2>Experience</h2>
+                <div>
+                    <div class="role">
+                        <div>
+                            <h3>Connex Telecommunications</h3>
+                            <p class="role-title">AWS Solutions Architect, Toronto</p>
+                            <p>Amazon Connect engineering for a financial services client, from design through to
+                                production incidents.</p>
+                        </div><span>2026–now</span>
+                    </div>
+                    <div class="role">
+                        <div>
+                            <h3>Valorbyte</h3>
+                            <p class="role-title">Fullstack and DevOps Engineer, contract, remote for Germany</p>
+                            <p>Moved a gaming platform from Spring Boot to Laravel, and made API responses 60%
+                                faster with Redis.</p>
+                        </div><span>2025</span>
+                    </div>
+                    <div class="role">
+                        <div>
+                            <h3>EZ37 Solutions</h3>
+                            <p class="role-title">DevOps Engineer, remote for London</p>
+                            <p>Ran microservices on Kubernetes, with security scanning and automated tests in every
+                                pipeline.</p>
+                        </div><span>2024–2025</span>
+                    </div>
+                    <div class="role">
+                        <div>
+                            <h3>Icon Logistics</h3>
+                            <p class="role-title">Senior Backend and DevOps Engineer, remote for Baltimore</p>
+                            <p>Built customer support workflows on Amazon Connect, and a notification system that
+                                cut delivery delays by 92%.</p>
+                        </div><span>2022–2025</span>
+                    </div>
+                    <div class="role">
+                        <div>
+                            <h3>Capriquota</h3>
+                            <p class="role-title">Founder and Senior Software Engineer, Nigeria</p>
+                            <p>Built and ran SaaS and enterprise systems for clients, from architecture to daily
+                                operations.</p>
+                        </div><span>2019–2023</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row reveal" id="projects">
+                <h2>Projects</h2>
+                <div class="two">
+                    <div>
+                        <h3><a href="https://buildroulette.dev" target="_blank" rel="noopener noreferrer">BuildRoulette</a></h3>
+                        <p>A platform where I design cloud architectures under real constraints and write down the
+                            trade-offs.</p>
+                    </div>
+                    <div>
+                        <h3><a href="https://github.com/GeneralFocus/LimitShield" target="_blank" rel="noopener noreferrer">LimitShield</a></h3>
+                        <p>Open-source rate limiting for Laravel, backed by Redis.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row reveal" id="writing">
+                <h2>Writing</h2>
+                <ul class="writing-list">
+                    <li><a href="https://buildroulette.dev/docs/we-built-an-ivr-that-doesn-t-trap-people-in-a-loop" target="_blank" rel="noopener noreferrer">We
+                            built an IVR that doesn't trap people in a loop</a></li>
+                    <li><a
+                            href="https://buildroulette.dev/docs/why-we-banned-long-lived-cloud-credentials-in-production" target="_blank" rel="noopener noreferrer">Why
+                            we banned long-lived cloud credentials in production</a></li>
+                    <li><a
+                            href="https://buildroulette.dev/docs/scaling-for-a-10-traffic-surge-when-infrastructure-has-no-time-to-react" target="_blank" rel="noopener noreferrer">Scaling
+                            for a 10× traffic surge with no time to react</a></li>
+                    <li><a
+                            href="https://buildroulette.dev/docs/designing-a-logging-and-observability-strategy-that-wont-bankrupt-you" target="_blank" rel="noopener noreferrer">A
+                            logging strategy that won't bankrupt you</a></li>
+                </ul>
+            </section>
+
+            <section class="row reveal" id="credentials">
+                <h2>Credentials</h2>
+                <div>
+                    <ul class="two certs">
+                        <li><a href="https://www.credly.com/users/oyinkansola-olabode/badges" target="_blank" rel="noopener noreferrer">AWS DevOps Engineer, Professional</a></li>
+                        <li><a href="https://www.credly.com/users/oyinkansola-olabode/badges" target="_blank" rel="noopener noreferrer">AWS Solutions Architect, Associate</a></li>
+                        <li><a href="https://www.credly.com/users/oyinkansola-olabode/badges" target="_blank" rel="noopener noreferrer">AWS Developer, Associate</a></li>
+                        <li><a href="https://www.credly.com/users/oyinkansola-olabode/badges" target="_blank" rel="noopener noreferrer">AWS CloudOps Engineer, Associate</a></li>
+                        <li><a href="https://www.credly.com/users/oyinkansola-olabode/badges" target="_blank" rel="noopener noreferrer">Google Cloud Engineer, Associate</a></li>
+                        <li><a href="https://www.credly.com/users/oyinkansola-olabode/badges" target="_blank" rel="noopener noreferrer">HashiCorp Terraform, Associate</a></li>
+                        <li><a href="https://www.credly.com/users/oyinkansola-olabode/badges" target="_blank" rel="noopener noreferrer">AWS AI Practitioner</a></li>
+                        <li><a href="https://www.credly.com/users/oyinkansola-olabode/badges" target="_blank" rel="noopener noreferrer">AWS Cloud Practitioner</a></li>
+                    </ul>
+                    <div class="two edu">
+                        <div>
+                            <h3>Seneca Polytechnic</h3>
+                            <p>Graduate Certificate in Cloud Architecture &amp; Administration, Honours, 2026</p>
+                        </div>
+                        <div>
+                            <h3>Skills Ontario</h3>
+                            <p>Bronze medal, Cloud Computing, 2026</p>
+                        </div>
+                        <div>
+                            <h3>Moshood Abiola Polytechnic</h3>
+                            <p>Higher National Diploma in Computer Science, 2020</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="reveal" id="contact">
+            <div class="email-row">
+                <a class="email-link" href="mailto:oyinkansola.qo@gmail.com">oyinkansola.qo@gmail.com</a>
+                <button type="button" class="copy-email" data-email="oyinkansola.qo@gmail.com" aria-label="Copy email address">Copy</button>
+            </div>
+            <div class="social">
+                <a href="https://linkedin.com/in/oyinkansola-olabode/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/GeneralFocus" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://x.com/generalfocus1" target="_blank" rel="noopener noreferrer">X</a>
+            </div>
+        </footer>
     </div>
-
-    <nav>
-        <a href="#hero" class="nav-logo">O<span>O</span>Q</a>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#stack">Stack</a></li>
-            <li><a href="#certifications">Certs</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <a href="mailto:oyinkansola.qo@gmail.com" class="nav-cta">✉ Get in touch</a>
-        <div class="ham" onclick="tm()"><span></span><span></span><span></span></div>
-    </nav>
-
-    <!-- HERO -->
-    <div id="hero">
-        <div class="hglow"></div>
-        <div class="hc">
-            <div class="badge">
-                <div class="dot"></div> Open to opportunities · Toronto, ON
-            </div>
-            <h1 class="hname">Oyinkansola<br><span class="ac">Olabode</span></h1>
-            <p class="htitle" id="ht"></p>
-            <p class="htag">6+ years designing secure, scalable cloud infrastructure on AWS.<br>Terraform IaC · CI/CD
-                automation · SOC 2 &amp; PCI DSS compliance.</p>
-            <div class="hbtns">
-                <a href="#experience" class="bp">→ View My Work</a>
-                <a href="https://github.com/GeneralFocus" target="_blank" class="bs">⌥ GitHub</a>
-                <a href="https://buildroulette.dev" target="_blank" class="bs">◈ BuildRoulette</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- ABOUT -->
-    <section id="about">
-        <div class="sw">
-            <div class="sl">01 — About</div>
-            <h2 class="st">Backend engineer turned<br>cloud infrastructure specialist.</h2>
-            <div class="agrid">
-                <div class="atext fu">
-                    <div class="locbadge">Toronto, ON, Canada · UTC -5 · Available remotely worldwide</div>
-                    <p>I'm Oyinkansola Olabode a <strong>Senior DevOps Engineer</strong> specialising in AWS cloud
-                        architecture, Terraform IaC and CI/CD automation. With 6+ years of production infrastructure
-                        experience across logistics, gaming, fintech and SaaS companies on three continents, I design
-                        systems that are reliable, secure and built to scale.</p>
-                    <p>What sets me apart is a backend engineering foundation that gives me genuine
-                        <strong>systems-level intuition</strong> most DevOps engineers don't have. I understand what's
-                        running on the infrastructure I build not just how to provision it. That background means I
-                        can spot application layer issues that surface as infrastructure problems and vice versa.
-                    </p>
-                    <p>I also run <a href="https://buildroulette.dev" target="_blank">BuildRoulette.dev</a> a platform
-                        where I design and ship production-grade cloud architectures, documenting explicit trade-offs
-                        across <strong>reliability, security, scalability and cost</strong>.</p>
-                </div>
-                <div class="scol fu" style="transition-delay:.15s">
-                    <div class="scard">
-                        <div class="snum">6+</div>
-                        <div class="slbl">Years production infrastructure</div>
-                    </div>
-                    <div class="scard">
-                        <div class="snum">85%</div>
-                        <div class="slbl">Deployment consistency improvement</div>
-                    </div>
-                    <div class="scard">
-                        <div class="snum">30%</div>
-                        <div class="slbl">AWS cost reduction delivered</div>
-                    </div>
-                    <div class="scard">
-                        <div class="snum">99.95%</div>
-                        <div class="slbl">Service availability achieved</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- TECH STACK -->
-    <section id="stack">
-        <div class="sw">
-            <div class="sl">02 — Tech Stack</div>
-            <h2 class="st">Tools I use to build<br>and operate production systems.</h2>
-            <div class="stack-grid fu">
-                <div class="stack-cat">
-                    <div class="stack-cat-label">Cloud &amp; Infrastructure</div>
-                    <div class="stack-pills">
-                        <span class="pill hi">AWS</span>
-                        <span class="pill hi">Terraform</span>
-                        <span class="pill">CloudFormation</span>
-                        <span class="pill">EC2</span>
-                        <span class="pill">ECS</span>
-                        <span class="pill">Lambda</span>
-                        <span class="pill">RDS Aurora</span>
-                        <span class="pill">S3</span>
-                        <span class="pill">VPC</span>
-                        <span class="pill">Route 53</span>
-                        <span class="pill">CloudFront</span>
-                        <span class="pill">IAM</span>
-                    </div>
-                </div>
-                <div class="stack-cat">
-                    <div class="stack-cat-label">Containers &amp; Orchestration</div>
-                    <div class="stack-pills">
-                        <span class="pill hi">Docker</span>
-                        <span class="pill hi">Kubernetes</span>
-                        <span class="pill">AWS ECS</span>
-                        <span class="pill">Helm</span>
-                        <span class="pill">ECR</span>
-                    </div>
-                </div>
-                <div class="stack-cat">
-                    <div class="stack-cat-label">CI/CD &amp; Automation</div>
-                    <div class="stack-pills">
-                        <span class="pill hi">GitHub Actions</span>
-                        <span class="pill hi">CircleCI</span>
-                        <span class="pill">Jenkins</span>
-                        <span class="pill">GitLab CI</span>
-                        <span class="pill">Ansible</span>
-                    </div>
-                </div>
-                <div class="stack-cat">
-                    <div class="stack-cat-label">Observability &amp; Reliability</div>
-                    <div class="stack-pills">
-                        <span class="pill hi">CloudWatch</span>
-                        <span class="pill hi">Prometheus</span>
-                        <span class="pill hi">Grafana</span>
-                        <span class="pill">ELK Stack</span>
-                        <span class="pill">Loki</span>
-                        <span class="pill">SNS</span>
-                        <span class="pill">SQS</span>
-                    </div>
-                </div>
-                <div class="stack-cat">
-                    <div class="stack-cat-label">Security &amp; Compliance</div>
-                    <div class="stack-pills">
-                        <span class="pill hi">SOC 2</span>
-                        <span class="pill hi">PCI DSS L1</span>
-                        <span class="pill">IAM Hardening</span>
-                        <span class="pill">Secrets Manager</span>
-                        <span class="pill">WAF</span>
-                        <span class="pill">Audit Readiness</span>
-                    </div>
-                </div>
-                <div class="stack-cat">
-                    <div class="stack-cat-label">Languages &amp; Databases</div>
-                    <div class="stack-pills">
-                        <span class="pill hi">Python</span>
-                        <span class="pill hi">Bash</span>
-                        <span class="pill hi">PHP / Laravel</span>
-                        <span class="pill">Redis</span>
-                        <span class="pill">PostgreSQL</span>
-                        <span class="pill">MySQL</span>
-                        <span class="pill">MongoDB</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CERTIFICATIONS -->
-    <section id="certifications">
-        <div class="sw">
-            <div class="sl">03 — Certifications</div>
-            <h2 class="st">Validated expertise.<br>Always growing.</h2>
-            <div class="cert-grid fu">
-
-                <a href="https://www.credly.com/earner/earned/badge/ec6a5393-a7aa-465b-ae7d-f1d932c48921" target="_blank" class="cert-card">
-                    <div class="cert-badge-icon">☁</div>
-                    <div class="cert-name">AWS Certified Solutions Architect</div>
-                    <div class="cert-issuer">Amazon Web Services · Associate</div>
-                </a>
-
-                <a href="https://www.credly.com/earner/earned/badge/540c910e-2dee-4285-a12c-51177fef5457" target="_blank" class="cert-card">
-                    <div class="cert-badge-icon">⚙</div>
-                    <div class="cert-name">AWS Certified Developer</div>
-                    <div class="cert-issuer">Amazon Web Services · Associate</div>
-                </a>
-
-                <a href="https://www.credly.com/earner/earned/badge/7ee280ee-22cb-4560-b35d-7502b5302f75" target="_blank" class="cert-card">
-                    <div class="cert-badge-icon">◈</div>
-                    <div class="cert-name">HashiCorp Terraform Associate</div>
-                    <div class="cert-issuer">HashiCorp · 003</div>
-                </a>
-
-                <a href="https://www.credly.com/earner/earned/badge/dcd39694-d044-4714-8e0b-c907f0185dc4" target="_blank" class="cert-card">
-                    <div class="cert-badge-icon">✦</div>
-                    <div class="cert-name">AWS Certified AI Practitioner</div>
-                    <div class="cert-issuer">Amazon Web Services · Practitioner</div>
-                </a>
-
-                <a href="https://www.credly.com/earner/earned/badge/293397f3-6dd4-44c2-a9d0-7762e0c74287" target="_blank" class="cert-card">
-                    <div class="cert-badge-icon">☁</div>
-                    <div class="cert-name">AWS Certified Cloud Practitioner</div>
-                    <div class="cert-issuer">Amazon Web Services · Practitioner</div>
-                </a>
-
-                <div class="cert-add">
-                    <div class="cert-add-icon">+</div>
-                    <div class="cert-add-txt">More coming</div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- EXPERIENCE (SECTOR-BASED) -->
-    <section id="experience">
-        <div class="sw">
-            <div class="sl">04 — Experience</div>
-            <h2 class="st">Industries I've built<br>reliable systems for.</h2>
-            <div class="exp-sectors fu">
-
-                <div class="sector" onclick="ts(this)">
-                    <div class="sec-head">
-                        <div class="sec-left">
-                            <div class="sec-industry">Logistics &amp; Supply Chain</div>
-                            <div class="sec-title">Infrastructure automation &amp; operational resilience</div>
-                            <div class="sec-tags">
-                                <span class="sec-tag">Terraform</span>
-                                <span class="sec-tag">GitHub Actions</span>
-                                <span class="sec-tag">AWS SES/SQS</span>
-                                <span class="sec-tag">CloudWatch</span>
-                                <span class="sec-tag">Jenkins</span>
-                            </div>
-                        </div>
-                        <div class="sec-toggle">+</div>
-                    </div>
-                    <div class="sec-body">
-                        <div class="sec-inner">
-                            <p class="sec-summary">Led infrastructure modernisation for a logistics platform automating
-                                AWS provisioning end-to-end, building CI/CD pipelines for microservices and
-                                implementing observability infrastructure that measurably reduced incident response time
-                                and deployment errors across production.</p>
-                            <div class="sec-metrics">
-                                <div class="metric">
-                                    <div class="metric-num">85%</div>
-                                    <div class="metric-lbl">Deployment consistency improvement</div>
-                                </div>
-                                <div class="metric">
-                                    <div class="metric-num">92%</div>
-                                    <div class="metric-lbl">Notification delay reduction</div>
-                                </div>
-                                <div class="metric">
-                                    <div class="metric-num">40%</div>
-                                    <div class="metric-lbl">MTTR reduction</div>
-                                </div>
-                            </div>
-                            <ul class="sec-il">
-                                <li>Automated AWS infrastructure provisioning with <strong>Terraform and
-                                        Jenkins</strong>, eliminating manual configuration errors across all production
-                                    environments</li>
-                                <li>Designed CI/CD pipelines for Laravel and Spring Boot microservices using
-                                    <strong>GitHub Actions</strong>, reducing deployment cycle time by 60%
-                                </li>
-                                <li>Built <strong>AWS SES and SQS notification engine with Redis caching</strong>,
-                                    reducing customer delivery delays by 92%</li>
-                                <li>Implemented <strong>CloudWatch monitoring and alerting</strong> with custom
-                                    runbooks, reducing mean time to resolution by 40%</li>
-                                <li>Established DevOps standards across the engineering organisation — IaC workflows,
-                                    code review processes and documentation protocols</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="sector" onclick="ts(this)">
-                    <div class="sec-head">
-                        <div class="sec-left">
-                            <div class="sec-industry">SaaS &amp; Enterprise Software</div>
-                            <div class="sec-title">High-availability containerised infrastructure &amp; cloud cost
-                                optimisation</div>
-                            <div class="sec-tags">
-                                <span class="sec-tag">Docker</span>
-                                <span class="sec-tag">Kubernetes</span>
-                                <span class="sec-tag">GitHub Actions</span>
-                                <span class="sec-tag">SOC 2</span>
-                                <span class="sec-tag">IAM</span>
-                            </div>
-                        </div>
-                        <div class="sec-toggle">+</div>
-                    </div>
-                    <div class="sec-body">
-                        <div class="sec-inner">
-                            <p class="sec-summary">Designed and operated containerised cloud infrastructure for a
-                                high-availability SaaS environment. Drove a 30% reduction in monthly AWS spend while
-                                maintaining 99.95% service availability and led SOC 2 preparation through
-                                infrastructure-level security hardening.</p>
-                            <div class="sec-metrics">
-                                <div class="metric">
-                                    <div class="metric-num">99.95%</div>
-                                    <div class="metric-lbl">Service availability</div>
-                                </div>
-                                <div class="metric">
-                                    <div class="metric-num">30%</div>
-                                    <div class="metric-lbl">AWS cost reduction</div>
-                                </div>
-                                <div class="metric">
-                                    <div class="metric-num">0</div>
-                                    <div class="metric-lbl">Downtime deployments</div>
-                                </div>
-                            </div>
-                            <ul class="sec-il">
-                                <li>Designed and deployed containerised infrastructure using <strong>Docker and
-                                        Kubernetes on AWS</strong> for high-availability production microservices</li>
-                                <li>Built automated CI/CD pipelines with <strong>GitHub Actions</strong> implementing
-                                    automated testing, security scanning and zero-downtime deployments</li>
-                                <li>Drove <strong>30% AWS cost reduction</strong> through resource right-sizing,
-                                    reserved instance purchasing and automated shutdown policies</li>
-                                <li>Strengthened security posture through <strong>IAM policy hardening, secrets
-                                        management</strong> and SOC 2 audit compliance preparation</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="sector" onclick="ts(this)">
-                    <div class="sec-head">
-                        <div class="sec-left">
-                            <div class="sec-industry">Gaming &amp; Consumer Platforms</div>
-                            <div class="sec-title">Cloud-native CI/CD &amp; high-concurrency backend architecture</div>
-                            <div class="sec-tags">
-                                <span class="sec-tag">Docker</span>
-                                <span class="sec-tag">Hetzner Cloud</span>
-                                <span class="sec-tag">Redis</span>
-                                <span class="sec-tag">Laravel</span>
-                                <span class="sec-tag">REST APIs</span>
-                            </div>
-                        </div>
-                        <div class="sec-toggle">+</div>
-                    </div>
-                    <div class="sec-body">
-                        <div class="sec-inner">
-                            <p class="sec-summary">Architected and delivered full-stack infrastructure for a
-                                high-concurrency gaming platform combining DevOps and backend engineering
-                                responsibilities to ship a fully automated CI/CD pipeline and a Redis-optimised API
-                                layer built for gameplay scale.</p>
-                            <div class="sec-metrics">
-                                <div class="metric">
-                                    <div class="metric-num">60%</div>
-                                    <div class="metric-lbl">API response time improvement</div>
-                                </div>
-                                <div class="metric">
-                                    <div class="metric-num">40%</div>
-                                    <div class="metric-lbl">Development velocity increase</div>
-                                </div>
-                                <div class="metric">
-                                    <div class="metric-num">100%</div>
-                                    <div class="metric-lbl">Automated deployment pipeline</div>
-                                </div>
-                            </div>
-                            <ul class="sec-il">
-                                <li>Architected and deployed <strong>dockerized CI/CD pipeline on Hetzner
-                                        Cloud</strong>, automating build, test and deployment for gaming application
-                                </li>
-                                <li>Implemented <strong>Redis caching strategy</strong> across REST API layer, achieving
-                                    60% improvement in response times under concurrent load</li>
-                                <li>Led backend migration from Spring Boot to Laravel, improving <strong>development
-                                        velocity by 40%</strong> and reducing technical debt through standardisation
-                                </li>
-                                <li>Designed database query optimisation and scalable caching architecture to support
-                                    <strong>high-concurrency gameplay requirements</strong>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="sector" onclick="ts(this)">
-                    <div class="sec-head">
-                        <div class="sec-left">
-                            <div class="sec-industry">SaaS · Freelance &amp; Consulting</div>
-                            <div class="sec-title">Full-lifecycle product engineering &amp; AWS infrastructure from
-                                scratch</div>
-                            <div class="sec-tags">
-                                <span class="sec-tag">PHP Laravel</span>
-                                <span class="sec-tag">AWS</span>
-                                <span class="sec-tag">MySQL</span>
-                                <span class="sec-tag">Redis</span>
-                                <span class="sec-tag">Microservices</span>
-                            </div>
-                        </div>
-                        <div class="sec-toggle">+</div>
-                    </div>
-                    <div class="sec-body">
-                        <div class="sec-inner">
-                            <p class="sec-summary">Delivered SaaS and enterprise solutions for multiple clients across
-                                industries owning the full product lifecycle from architecture design through
-                                deployment and production operations. Built and established DevOps practices,
-                                infrastructure automation and monitoring from the ground up.</p>
-                            <div class="sec-metrics">
-                                <div class="metric">
-                                    <div class="metric-num">7+</div>
-                                    <div class="metric-lbl">Years client delivery</div>
-                                </div>
-                                <div class="metric">
-                                    <div class="metric-num">Multi</div>
-                                    <div class="metric-lbl">Industry verticals</div>
-                                </div>
-                                <div class="metric">
-                                    <div class="metric-num">0→1</div>
-                                    <div class="metric-lbl">DevOps built from scratch</div>
-                                </div>
-                            </div>
-                            <ul class="sec-il">
-                                <li>Built and maintained production backend systems, REST APIs and microservices using
-                                    <strong>PHP Laravel, MySQL, Redis and AWS</strong>
-                                </li>
-                                <li>Led complete product lifecycle from architecture design through deployment, schema
-                                    design and performance tuning</li>
-                                <li>Implemented infrastructure automation, monitoring and deployment pipelines on AWS
-                                    <strong>establishing DevOps practices from scratch</strong> for multiple
-                                    organisations
-                                </li>
-                                <li>Managed engineering execution, product roadmap planning and direct technical client
-                                    delivery across concurrent engagements</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects">
-        <div class="sw">
-            <div class="sl">05 — Projects</div>
-            <h2 class="st">Open-source and platforms<br>I've built in public.</h2>
-            <div class="pgrid fu">
-
-                <a href="https://buildroulette.dev" target="_blank" class="pc">
-                    <div class="pn">01</div>
-                    <div class="pt">BuildRoulette.dev</div>
-                    <div class="pd">A systems engineering platform where I design and ship production-grade cloud and
-                        distributed architectures under real-world constraints documenting trade-offs across
-                        reliability, security, scalability and cost.</div>
-                    <div class="pf">
-                        <div class="ps"><span class="tag">AWS</span><span class="tag">System Design</span><span
-                                class="tag">IaC</span></div><span class="pl">↗ live</span>
-                    </div>
-                </a>
-
-                <a href="https://github.com/GeneralFocus/LimitShield" target="_blank" class="pc">
-                    <div class="pn">02</div>
-                    <div class="pt">LimitShield</div>
-                    <div class="pd">Open-source Laravel middleware for API rate limiting. Supports IP-based and
-                        user-based limits with Redis for distributed enforcement. Customisable responses for rate limit
-                        breaches. Published on Composer.</div>
-                    <div class="pf">
-                        <div class="ps"><span class="tag">PHP</span><span class="tag">Laravel</span><span
-                                class="tag">Redis</span></div><span class="pl">↗ github</span>
-                    </div>
-                </a>
-
-                <a href="https://github.com/GeneralFocus/AWSCloud" target="_blank" class="pc">
-                    <div class="pn">03</div>
-                    <div class="pd">Production-ready AWS code snippets covering EC2, S3, API Gateway, SQS, Kinesis, EFS,
-                        Route 53 and CloudFormation. Built as a practical reference for engineers shipping on AWS.
-                    </div>
-                    <div class="pt">AWS Cloud Snippets</div>
-                    <div class="pf">
-                        <div class="ps"><span class="tag">Shell</span><span class="tag">Python</span><span
-                                class="tag">AWS</span></div><span class="pl">↗ github</span>
-                    </div>
-                </a>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- PRINCIPLES -->
-    <section id="principles">
-        <div class="sw">
-            <div class="sl">06 — Principles</div>
-            <h2 class="st">How I think about<br>building systems.</h2>
-            <div class="prwrap fu">
-                <div class="pr">
-                    <div class="prn">01</div>
-                    <div class="prt">Reliability over hype</div>
-                    <p class="prb">New tools earn their place by solving real problems, not by being new. Every
-                        architecture decision is evaluated against proven reliability patterns before chasing the latest
-                        trend. Infrastructure that works at 2am matters more than infrastructure that demos well.</p>
-                </div>
-                <div class="pr">
-                    <div class="prn">02</div>
-                    <div class="prt">Automation over manual processes</div>
-                    <p class="prb">If you do something twice, automate it. Manual processes are failure points with
-                        memory leaks. Infrastructure that can't deploy itself can't scale and teams that rely on toil
-                        will always be firefighting instead of building.</p>
-                </div>
-                <div class="pr">
-                    <div class="prn">03</div>
-                    <div class="prt">Clear architecture over complexity</div>
-                    <p class="prb">The best infrastructure design is the one the next engineer can reason about during
-                        an incident. Cleverness is a liability. Clarity is an asset. If I can't explain a system in a
-                        diagram in under five minutes, it's probably too complex.</p>
-                </div>
-                <div class="pr">
-                    <div class="prn">04</div>
-                    <div class="prt">Documentation over assumptions</div>
-                    <p class="prb">Undocumented architecture exists only in the heads of the people who built it and
-                        they leave. Runbooks, ADRs and READMEs are first-class engineering deliverables. Writing is
-                        part of the job, not a nice-to-have after.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SPEAKING -->
-    <section id="speaking">
-        <div class="sw">
-            <div class="sl">07 — Speaking &amp; Writing</div>
-            <h2 class="st">Sharing what I know<br>with the community.</h2>
-            <div class="spgrid fu">
-                <div class="spcard sp-cta">
-                    <div class="sptyp">Speaking &amp; Community</div>
-                    <div class="sp-cta-content">
-                        <h3 class="sp-cta-title">Looking for a speaker?</h3>
-                        <p class="sp-cta-text">I regularly speak at meetups and conferences about Cloud Infrastructure,
-                            Terraform, CI/CD, and scaling DevOps practices.</p>
-                        <a href="mailto:oyinkansola.qo@gmail.com?subject=Speaking Inquiry" class="bp">Invite me to
-                            speak</a>
-                    </div>
-                </div>
-                <div class="spcard br-card">
-                    <div class="sptyp">Writing on BuildRoulette</div>
-                    <a href="https://buildroulette.dev/docs/we-built-an-ivr-that-doesn-t-trap-people-in-a-loop"
-                        target="_blank" class="wl">
-                        <div class="wt">We Built an IVR That Doesn't Trap People in a Loop</div>
-                        <div class="wa">→</div>
-                    </a>
-                    <a href="https://buildroulette.dev/docs/designing-a-logging-and-observability-strategy-that-wont-bankrupt-you"
-                        target="_blank" class="wl">
-                        <div class="wt">Designing a logging and observability strategy that won't bankrupt you</div>
-                        <div class="wa">→</div>
-                    </a>
-                    <a href="https://buildroulette.dev/docs/when-vpc-segmentation-increases-cost-and-operational-risk-a-production-case"
-                        target="_blank" class="wl">
-                        <div class="wt">When VPC Segmentation Increases Cost and Operational Risk)</div>
-                        <div class="wa">→</div>
-                    </a>
-                    <a href="https://buildroulette.dev/docs/scaling-for-a-10-traffic-surge-when-infrastructure-has-no-time-to-react"
-                        target="_blank" class="wl">
-                        <div class="wt">Scaling for a 10× Traffic Surge When Infrastructure Has No Time to React</div>
-                        <div class="wa">→</div>
-                    </a>
-                    <a href="https://buildroulette.dev/docs/why-we-banned-long-lived-cloud-credentials-in-production"
-                        target="_blank" class="wl">
-                        <div class="wt">Why We Banned Long-Lived Cloud Credentials in Production</div>
-                        <div class="wa">→</div>
-                    </a>
-                    <a href="https://buildroulette.dev" target="_blank" class="wl br-link">
-                        <div class="wt">All articles on BuildRoulette.dev →</div>
-                        <div></div>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact">
-        <div class="sw">
-            <div class="sl">08 — Contact</div>
-            <div class="cinn">
-                <div class="fu">
-                    <h2 class="ch">Let's build something<br><em>reliable together.</em></h2>
-                    <p class="csub">Open to Senior DevOps and Cloud Infrastructure roles, short-term consulting and
-                        technical speaking opportunities. Based in Toronto available remotely worldwide.</p>
-                    <div class="clinks">
-                        <a href="https://linkedin.com/in/oyinkansola-olabode/" target="_blank" class="clink"><span
-                                class="ci">in</span>linkedin.com/in/oyinkansola-olabode</a>
-                        <a href="https://github.com/GeneralFocus" target="_blank" class="clink"><span
-                                class="ci">⌥</span>github.com/GeneralFocus</a>
-                        <a href="https://buildroulette.dev" target="_blank" class="clink"><span
-                                class="ci">◈</span>buildroulette.dev</a>
-                        <a href="https://x.com/generalfocus1" target="_blank" class="clink"><span
-                                class="ci">𝕏</span>@generalfocus1</a>
-                        <a href="mailto:oyinkansola.qo@gmail.com" class="clink"><span
-                                class="ci">@</span>oyinkansola.qo@gmail.com</a>
-                    </div>
-                </div>
-                <div class="fu" style="transition-delay:.15s">
-                    <div class="term">
-                        <div class="tbar">
-                            <div class="tdot trd"></div>
-                            <div class="tdot tyw"></div>
-                            <div class="tdot tor"></div>
-                        </div>
-                        <div class="tl"><span class="tcmd">$ whoami</span></div>
-                        <div class="tl tok">oyinkansola-olabode · Senior DevOps Engineer</div>
-                        <br>
-                        <div class="tl"><span class="tcmd">$ cat location.txt</span></div>
-                        <div class="tl tout">Toronto, ON, Canada · open to remote worldwide</div>
-                        <br>
-                        <div class="tl"><span class="tcmd">$ cat certs.txt</span></div>
-                        <div class="tl tout">aws-solutions-architect-associate ✓</div>
-                        <div class="tl tout">aws-developer-associate ✓</div>
-                        <div class="tl tout">aws-ai-practitioner ✓</div>
-                        <div class="tl tout">aws-cloud-practitioner ✓</div>
-                        <div class="tl tout">hashicorp-terraform-associate-003 ✓</div>
-                        <br>
-                        <div class="tl"><span class="tcmd">$ cat status.txt</span></div>
-                        <div class="tl tok">✓ available let's build something reliable</div>
-                        <br>
-                        <div class="tl"><span class="tcmd">$ _<span class="cur"></span></span></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <span>© 2026 Oyinkansola Olabode · Toronto, ON</span>
-    </footer>
-
     <script>
-        function ts(el) { const o = el.classList.contains('open'); document.querySelectorAll('.sector').forEach(s => s.classList.remove('open')); if (!o) el.classList.add('open'); }
-        function tm() { document.getElementById('mob').classList.toggle('open'); }
-        function cm() { document.getElementById('mob').classList.remove('open'); }
+        const captions = {
+            normal: "The caller is looked up, queued and connected to an agent.",
+            fail: "In production, a Lambda was throttled under 100K+ calls. My fallback kept callers in the flow and offered a callback.",
+            wait: "The caller leaves a voicemail, and it arrives in a shared agent inbox."
+        };
+        const routes = {
+            wide: {
+                normal: "M8 60 H1032",
+                fail: "M8 60 H490 L560 130 H680 L750 60 H1032",
+                wait: "M8 60 H770 L840 130 H962 L1032 60"
+            },
+            phone: {
+                normal: "M12 16 V340",
+                fail: "M12 16 V132 L50 168 V184 L12 220 V340",
+                wait: "M12 16 V240 L50 276 V304 L12 340"
+            }
+        };
+        const diagram = document.querySelector('.diagram');
+        const caption = document.getElementById('caption');
+        const buttons = Array.from(document.querySelectorAll('button[data-mode]'));
+        const triggers = document.querySelectorAll('[data-trigger]');
+        const dots = Array.from(document.querySelectorAll('.dot'));
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const frames = new WeakMap();
 
-        const obs = new IntersectionObserver(e => { e.forEach(x => { if (x.isIntersecting) x.target.classList.add('vis'); }); }, { threshold: .08 });
-        document.querySelectorAll('.fu').forEach(el => obs.observe(el));
+        function animateDot(dot, mode) {
+            const prev = frames.get(dot);
+            if (prev) cancelAnimationFrame(prev);
 
-        const htEl = document.getElementById('ht');
-        const htxt = 'Senior DevOps Engineer · AWS & Terraform Specialist';
-        let i = 0; function tp() { if (i < htxt.length) { htEl.textContent += htxt[i++]; setTimeout(tp, 38); } }
-        setTimeout(tp, 600);
+            const box = dot.closest('.wide, .phone');
+            if (!box || getComputedStyle(box).display === 'none') return;
 
-        const secs = document.querySelectorAll('section[id]');
-        window.addEventListener('scroll', () => {
-            let cur = '';
-            secs.forEach(s => { if (window.scrollY >= s.offsetTop - 130) cur = s.id; });
-            document.querySelectorAll('.nav-links a').forEach(a => {
-                a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+            const track = dot.previousElementSibling;
+            track.setAttribute('d', routes[dot.dataset.kind][mode]);
+            const total = track.getTotalLength();
+            if (!total) return;
+
+            if (reducedMotion) {
+                const end = track.getPointAtLength(total);
+                dot.setAttribute('cx', end.x);
+                dot.setAttribute('cy', end.y);
+                dot.style.opacity = '1';
+                return;
+            }
+
+            const duration = 2200;
+            const start = performance.now();
+
+            function step(now) {
+                const t = Math.min((now - start) / duration, 1);
+                const eased = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+                const pt = track.getPointAtLength(eased * total);
+                dot.setAttribute('cx', pt.x);
+                dot.setAttribute('cy', pt.y);
+                dot.style.opacity = t < 0.08 ? String(t / 0.08) : '1';
+                if (t < 1) {
+                    frames.set(dot, requestAnimationFrame(step));
+                }
+            }
+
+            frames.set(dot, requestAnimationFrame(step));
+        }
+
+        function show(mode) {
+            const changed = diagram.dataset.mode !== mode;
+            diagram.dataset.mode = mode;
+            buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === mode));
+
+            if (changed) {
+                caption.textContent = captions[mode];
+                if (!reducedMotion && caption.animate) {
+                    caption.animate(
+                        [
+                            { opacity: 0, transform: 'translateY(4px)' },
+                            { opacity: 1, transform: 'translateY(0)' }
+                        ],
+                        { duration: 240, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
+                    );
+                }
+            }
+
+            dots.forEach(dot => animateDot(dot, mode));
+        }
+
+        buttons.forEach((b, idx) => {
+            b.addEventListener('click', () => show(b.dataset.mode));
+            b.addEventListener('keydown', e => {
+                if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+                e.preventDefault();
+                const next = buttons[(idx + (e.key === 'ArrowRight' ? 1 : -1) + buttons.length) % buttons.length];
+                next.focus();
+                show(next.dataset.mode);
             });
         });
+
+        triggers.forEach(el => {
+            el.addEventListener('click', () => show(el.dataset.trigger));
+        });
+
+        dots.forEach(dot => animateDot(dot, diagram.dataset.mode));
+        window.matchMedia('(max-width: 700px)').addEventListener('change', () => {
+            dots.forEach(dot => animateDot(dot, diagram.dataset.mode));
+        });
+
+        const copyBtn = document.querySelector('.copy-email');
+        if (copyBtn) {
+            let copyTimer;
+            copyBtn.addEventListener('click', async () => {
+                const email = copyBtn.dataset.email;
+                try {
+                    await navigator.clipboard.writeText(email);
+                } catch {
+                    const tmp = document.createElement('textarea');
+                    tmp.value = email;
+                    tmp.setAttribute('readonly', '');
+                    tmp.style.position = 'fixed';
+                    tmp.style.opacity = '0';
+                    document.body.appendChild(tmp);
+                    tmp.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(tmp);
+                }
+                copyBtn.textContent = 'Copied';
+                copyBtn.classList.add('is-copied');
+                clearTimeout(copyTimer);
+                copyTimer = setTimeout(() => {
+                    copyBtn.textContent = 'Copy';
+                    copyBtn.classList.remove('is-copied');
+                }, 2000);
+            });
+        }
+
+        const reveals = document.querySelectorAll('.reveal');
+        if (!reducedMotion && 'IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(
+                entries => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                },
+                { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+            );
+            reveals.forEach(el => observer.observe(el));
+        } else {
+            reveals.forEach(el => el.classList.add('is-visible'));
+        }
     </script>
 </body>
 
